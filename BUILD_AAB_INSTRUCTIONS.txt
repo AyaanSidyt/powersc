@@ -1,0 +1,14 @@
+Powerscreen Android App Bundle (AAB) build
+
+This ZIP contains the source code, not a compiled AAB.
+
+1. Extract this ZIP on Windows.
+2. Install Node.js 22 and run npm install in the extracted folder.
+3. Run npx eas-cli login and sign in to the Expo account that owns siidayaans-team / poerscreen.
+4. Run npx eas-cli build --platform android --profile production
+5. Follow EAS prompts for Android signing credentials.
+6. Download the resulting .aab from the EAS build link.
+
+IMPORTANT: The original project uses com.siidayaansteam.poerscreen and EAS project ID f6baa03f-c8e6-4ac3-8082-80aa00090de7. If updating an existing Play Store listing, signing must match the existing Play app signing/upload-key configuration.
+
+Do not upload this ZIP to Play Console: upload the built .aab instead.

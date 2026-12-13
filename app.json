@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "PowerSeen Offline Demo",
+    "slug": "poerscreen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo_square.png",
+    "scheme": "powerscreen",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.powerscreen.app"
+    },
+    "android": {
+      "package": "com.powerscreen.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#07050A",
+        "foregroundImage": "./assets/images/logo_square.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/logo_square.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#07050A",
+          "image": "./assets/images/logo_square.png",
+          "imageWidth": 120
+        }
+      ],
+      "expo-font",
+      "expo-image",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-secure-store",
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f6baa03f-c8e6-4ac3-8082-80aa00090de7"
+      }
+    },
+    "owner": "siidayaans-team"
+  }
+}
