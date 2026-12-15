@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "PowerSeen Offline Demo",
@@ -9,7 +10,7 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.powerscreen.app"
+      "bundleIdentifier": "com.powerseen.app"
     },
     "android": {
       "package": "com.powerscreen.app",
