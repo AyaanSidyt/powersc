@@ -13,7 +13,7 @@
       "bundleIdentifier": "com.powerseen.app"
     },
     "android": {
-      "package": "com.powerscreen.app",
+      "package": "com.powerseen.app",
       "adaptiveIcon": {
         "backgroundColor": "#07050A",
         "foregroundImage": "./assets/images/logo_square.png"
